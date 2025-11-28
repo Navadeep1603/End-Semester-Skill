@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-badge">EDU</span>
+                <div>
+                    <p class="brand-name">EduTrack</p>
+                    <p class="brand-subtitle">Student Portal</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a class="nav-item active" href="#dashboard">Dashboard</a>
+                <a class="nav-item" href="#courses">Courses</a>
+                <a class="nav-item" href="#marks">Marks</a>
+                <a class="nav-item" href="#notifications">Notifications</a>
+                <a class="nav-item" href="#">Settings</a>
+            </nav>
+            <div class="profile">
+                <div>
+                    <p class="profile-name">User</p>
+                    <p class="profile-role">Batch 2025</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main" id="dashboard">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">Welcome back</p>
+                    <h1>Student Dashboard</h1>
+                </div>
+                <div class="topbar-actions">
+                    <button class="icon-button" aria-label="Notifications">
+                        <span>🔔</span>
+                    </button>
+                    <button class="primary-button">Download Report</button>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <article class="card stat-card">
+                    <p class="eyebrow">Overall Grade</p>
+                    <h2>8.7 CGPA</h2>
+                    <p class="trend positive">+0.4 since last term</p>
+                </article>
+                <article class="card stat-card">
+                    <p class="eyebrow">Completed Credits</p>
+                    <h2>82 / 120</h2>
+                    <p class="trend neutral">On track</p>
+                </article>
+                <article class="card stat-card">
+                    <p class="eyebrow">Pending Assignments</p>
+                    <h2>3</h2>
+                    <p class="trend negative">Due this week</p>
+                </article>
+                <article class="card stat-card">
+                    <p class="eyebrow">Notifications</p>
+                    <h2>5 unread</h2>
+                    <p class="trend neutral">Last updated 2h ago</p>
+                </article>
+            </section>
+
+            <section class="content-grid">
+                <article class="card notifications" id="notifications">
+                    <div class="card-header">
+                        <h3>Notifications</h3>
+                        <button class="text-button">View all</button>
+                    </div>
+                    <ul class="list">
+                        <li>
+                            <p class="list-title">Midterm result released</p>
+                            <p class="list-meta">Data Structures · 1 hour ago</p>
+                        </li>
+                        <li>
+                            <p class="list-title">Assignment deadline extended</p>
+                            <p class="list-meta">Operating Systems · 3 hours ago</p>
+                        </li>
+                        <li>
+                            <p class="list-title">Lab attendance updated</p>
+                            <p class="list-meta">Networks Lab · Yesterday</p>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card activities">
+                    <div class="card-header">
+                        <h3>Recent Activities</h3>
+                        <button class="text-button">See timeline</button>
+                    </div>
+                    <ul class="timeline">
+                        <li>
+                            <div class="timeline-dot"></div>
+                            <div>
+                                <p class="list-title">Scored 92% in Linear Algebra quiz</p>
+                                <p class="list-meta">Today · Dr. Nair</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="timeline-dot"></div>
+                            <div>
+                                <p class="list-title">Submitted AI assignment</p>
+                                <p class="list-meta">Yesterday · Auto-graded</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="timeline-dot"></div>
+                            <div>
+                                <p class="list-title">Attended workshop: Career in ML</p>
+                                <p class="list-meta">2 days ago · Innovation Lab</p>
+                            </div>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card quick-stats">
+                    <div class="card-header">
+                        <h3>Quick Stats</h3>
+                    </div>
+                    <div class="progress">
+                        <div>
+                            <p class="list-title">Attendance</p>
+                            <p class="list-meta">92%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <span style="width: 92%"></span>
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div>
+                            <p class="list-title">Assignments</p>
+                            <p class="list-meta">14 / 17</p>
+                        </div>
+                        <div class="progress-bar">
+                            <span style="width: 82%"></span>
+                        </div>
+                    </div>
+                    <div class="progress">
+                        <div>
+                            <p class="list-title">Lab work</p>
+                            <p class="list-meta">6 / 8</p>
+                        </div>
+                        <div class="progress-bar">
+                            <span style="width: 75%"></span>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="panel-grid">
+                <article class="card courses-card" id="courses">
+                    <div class="card-header">
+                        <h3>Current Courses</h3>
+                        <span class="chip">6 enrolled</span>
+                    </div>
+                    <ul class="course-list">
+                        <li>
+                            <div>
+                                <p class="list-title">Data Structures</p>
+                                <p class="list-meta">Dr. Mehta · 4 credits</p>
+                            </div>
+                            <span class="status success">A</span>
+                        </li>
+                        <li>
+                            <div>
+                                <p class="list-title">Operating Systems</p>
+                                <p class="list-meta">Prof. Sen · 3 credits</p>
+                            </div>
+                            <span class="status warning">B+</span>
+                        </li>
+                        <li>
+                            <div>
+                                <p class="list-title">Database Systems</p>
+                                <p class="list-meta">Dr. Kulkarni · 4 credits</p>
+                            </div>
+                            <span class="status success">A-</span>
+                        </li>
+                        <li>
+                            <div>
+                                <p class="list-title">Linear Algebra</p>
+                                <p class="list-meta">Dr. Nair · 3 credits</p>
+                            </div>
+                            <span class="status neutral">B</span>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card marks-card" id="marks">
+                    <div class="card-header">
+                        <h3>Marks Overview</h3>
+                        <button class="text-button">Download CSV</button>
+                    </div>
+                    <div class="table-wrapper">
+                        <table class="marks-table">
+                            <thead>
+                                <tr>
+                                    <th>Course</th>
+                                    <th>Assessment</th>
+                                    <th>Score</th>
+                                    <th>Weight</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Data Structures</td>
+                                    <td>Midterm</td>
+                                    <td>46 / 50</td>
+                                    <td>40%</td>
+                                </tr>
+                                <tr>
+                                    <td>Operating Systems</td>
+                                    <td>Project</td>
+                                    <td>88 / 100</td>
+                                    <td>30%</td>
+                                </tr>
+                                <tr>
+                                    <td>AI Foundations</td>
+                                    <td>Quiz</td>
+                                    <td>18 / 20</td>
+                                    <td>10%</td>
+                                </tr>
+                                <tr>
+                                    <td>Networks Lab</td>
+                                    <td>Lab Eval</td>
+                                    <td>27 / 30</td>
+                                    <td>20%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
+
